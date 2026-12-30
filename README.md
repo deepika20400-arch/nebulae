@@ -33,4 +33,4 @@ I design the way I'd brief a team, then let AI do the typing.
 
 ---
 
-<sub>Designed and built by [Saravanakumar](https://github.com/saravanakumar-ux), with AI as a building partner. MIT licensed.</sub>
+<sub>Designed and built by [Saravanakumar](https://github.com/saravanakumar-ux) and [Deepika](https://github.com/deepika20400-arch), with AI as a building partner. MIT licensed.</sub>
